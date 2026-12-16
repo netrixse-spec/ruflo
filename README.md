@@ -532,3 +532,5 @@ Benchmark internals (for reproduction): [`sota-workload-spec.md`](https://github
 ## License
 
 MIT - [RuvNet](https://github.com/ruvnet)
+
+pnpm install --no-frozen-lockfile && pnpm run build
